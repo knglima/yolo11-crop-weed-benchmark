@@ -155,6 +155,29 @@ Sobe servidor Gradio em `http://localhost:7860` com as três variantes carregada
 
 ---
 
+## 📥 Pesos treinados
+
+Os pesos `best.pt` das três variantes estão disponíveis na [Release v1.0.0](https://github.com/knglima/yolo11-crop-weed-benchmark/releases/tag/v1.0.0):
+
+| Variante | mAP@0,5 | Tamanho | Download |
+|----------|--------:|--------:|----------|
+| YOLO11n | 0,788 | 5,2 MB  | [yolo11n_best.pt](https://github.com/knglima/yolo11-crop-weed-benchmark/releases/download/v1.0.0/yolo11n_best.pt) |
+| YOLO11s | 0,805 | 18,3 MB | [yolo11s_best.pt](https://github.com/knglima/yolo11-crop-weed-benchmark/releases/download/v1.0.0/yolo11s_best.pt) |
+| YOLO11m | 0,804 | 38,7 MB | [yolo11m_best.pt](https://github.com/knglima/yolo11-crop-weed-benchmark/releases/download/v1.0.0/yolo11m_best.pt) |
+
+Uso rapido com Ultralytics:
+
+```python
+from ultralytics import YOLO
+model = YOLO("yolo11n_best.pt")
+results = model.predict("sua_imagem.jpg")
+```
+
+Caso prefira treinar do zero, todo o pipeline é determinístico (seed = 42) e reproduz os resultados em hardware com CUDA 12.4 + PyTorch 2.5.1.
+
+
+
+
 ## 📊 Receita de treino
 
 | Hiperparâmetro            | Valor                                |
