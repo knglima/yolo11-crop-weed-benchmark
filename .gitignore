@@ -1,0 +1,61 @@
+# =====================================================
+# Python
+# =====================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =====================================================
+# IDE
+# =====================================================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# =====================================================
+# Dataset e pesos (NAO commitar — baixar do original)
+# =====================================================
+# Dataset: deve ser baixado de https://github.com/EvertonTetila/WEED6C-Dataset
+data/raw/
+data/interim/
+data/processed/
+WEED6C-Dataset*/
+
+# Pesos treinados (.pt) — distribuir via GitHub Releases, nao commitar
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# =====================================================
+# Runs de treinamento
+# =====================================================
+experiments/
+runs/
+wandb/
+
+# =====================================================
+# Logs
+# =====================================================
+*.log
+
+# =====================================================
+# Sistema
+# =====================================================
+Thumbs.db
+.Trash-*
+
+# =====================================================
+# Gradio (cache de arquivos da demo)
+# =====================================================
+.gradio/
+flagged/

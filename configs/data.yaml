@@ -1,0 +1,13 @@
+# Configuracao do dataset apos curadoria
+# IMPORTANTE: ajuste o `path` abaixo para o local onde voce extraiu o
+# dataset processado (apos rodar os scripts de src/data_curation/).
+# Pode ser caminho relativo (data/processed) ou absoluto.
+
+path: data/processed
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  - crop
+  - weed

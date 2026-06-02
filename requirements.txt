@@ -1,0 +1,29 @@
+# Core
+ultralytics==8.4.38   # 8.3.x nao compativel com numpy 2.x (np.trapz removido)
+torch==2.5.1
+torchvision==0.20.1
+
+# Image / data (numpy/pillow vem do PyTorch — deixados sem pin estrito)
+opencv-python>=4.10,<5
+Pillow>=11,<13
+numpy>=1.26,<3
+pandas>=2.2,<3
+
+# Plotting
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Splits and ML utils
+scikit-learn==1.5.2
+
+# Demo
+gradio==5.6.0
+huggingface_hub>=0.26,<0.30   # gradio 5.6 nao suporta hf_hub 1.x (HfFolder removido)
+
+# Utilitarios
+tqdm==4.66.6
+pyyaml==6.0.2
+imagehash==4.3.1
+
+# Tracking (opcional)
+# wandb==0.18.7
