@@ -80,8 +80,8 @@ Veja gráficos em `results/figures/` e tabelas completas em `results/tables/`.
 ### Instalação
 
 ```bash
-git clone https://github.com/<seu-usuario>/<seu-repo>.git
-cd <seu-repo>
+git clone https://github.com/knglima/yolo11-crop-weed-benchmark.git
+cd cd yolo11-crop-weed-benchmark
 
 # Cria e ativa um virtualenv com Python 3.12
 py -3.12 -m venv .venv
@@ -170,15 +170,6 @@ Sobe servidor Gradio em `http://localhost:7860` com as três variantes carregada
 
 Hiperparâmetros e tempos por variante: ver `EXPERIMENT_LOG.md`.
 
----
-
-## 📥 Pesos treinados
-
-Os arquivos `best.pt` das três variantes serão disponibilizados via **GitHub Releases** desta página (em breve). Para reproduzir os resultados sem treinar, baixe os pesos e coloque-os em `experiments/<variante>/weights/best.pt`.
-
-Caso prefira treinar do zero, todo o pipeline é determinístico (seed = 42) e reproduz os resultados em hardware com CUDA 12.4 + PyTorch 2.5.1.
-
----
 
 ## 📖 Citação
 
