@@ -199,10 +199,3 @@ Código deste repositório: **MIT** (veja [LICENSE](LICENSE)).
 Dataset: não redistribuído aqui. Consulte os termos de uso no [repositório oficial do WEED6C](https://github.com/EvertonTetila/WEED6C-Dataset).
 
 ---
-
-## 🤝 Contato
-
-Autor correspondente: **Emanuel C. Miranda** — emanuel.castro@academico.ifg.edu.br
-Presenter: **Mateus Lima** — lima.mateus@academico.ifg.edu.br
-
-Para questões sobre o código, abra uma issue no repositório.
